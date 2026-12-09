@@ -121,6 +121,7 @@ Published reports maintained by [33Labs](https://33labs.ai).
 | BackedFund | [PDF](reports/backedfund-security-audit-report.pdf) |
 | Elastic Markets | [PDF](reports/elastic-markets-security-audit-report.pdf) |
 | Recoup | [PDF](reports/recoup-security-audit-report.pdf) |
+| Coinviction | [PDF](reports/coinviction-security-audit-report.pdf) |
 
 ---
 
